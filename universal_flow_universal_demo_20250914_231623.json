@@ -1,0 +1,495 @@
+{
+  "session_info": {
+    "session_id": "7d105856",
+    "session_name": "universal_demo",
+    "total_events": 22,
+    "wrapped_objects": [
+      "chatbot_alice",
+      "data_analyzer"
+    ]
+  },
+  "flow_summary": {
+    "Total Events": 22,
+    "Event Types": {
+      "session_start": 1,
+      "agent_init": 2,
+      "method_call": 6,
+      "method_response": 6,
+      "function_call": 2,
+      "function_response": 2,
+      "custom": 1,
+      "llm_request": 1,
+      "llm_response": 1
+    },
+    "Agents Used": [
+      "data_analyzer",
+      "chatbot_alice"
+    ],
+    "Methods Called": [
+      "chat",
+      "generate_report",
+      "load_data",
+      "analyze",
+      "get_history"
+    ],
+    "Functions Called": [
+      "weather_func",
+      "auto_bot_chat"
+    ],
+    "Total Duration (ms)": 1673.28
+  },
+  "events": [
+    {
+      "event_id": "session_start_0000_1593",
+      "event_type": "session_start",
+      "timestamp": "2025-09-14T23:16:21.593367",
+      "duration_ms": null,
+      "agent_id": null,
+      "agent_type": null,
+      "method_name": null,
+      "function_name": null,
+      "input_data": null,
+      "output_data": null,
+      "metadata": {
+        "session_name": "universal_demo"
+      },
+      "parent_event_id": null,
+      "depth_level": 0,
+      "error_info": null
+    },
+    {
+      "event_id": "agent_init_0001_1593",
+      "event_type": "agent_init",
+      "timestamp": "2025-09-14T23:16:21.593446",
+      "duration_ms": null,
+      "agent_id": "chatbot_alice",
+      "agent_type": "CustomChatBot",
+      "method_name": null,
+      "function_name": null,
+      "input_data": null,
+      "output_data": null,
+      "metadata": {
+        "agent_class": "<class '__main__.CustomChatBot'>",
+        "agent_module": "__main__",
+        "agent_attributes": {
+          "conversation_history": "[]",
+          "name": "Alice"
+        }
+      },
+      "parent_event_id": null,
+      "depth_level": 0,
+      "error_info": null
+    },
+    {
+      "event_id": "method_call_0002_1593",
+      "event_type": "method_call",
+      "timestamp": "2025-09-14T23:16:21.593479",
+      "duration_ms": null,
+      "agent_id": "chatbot_alice",
+      "agent_type": null,
+      "method_name": "chat",
+      "function_name": null,
+      "input_data": {
+        "args": [
+          "Hello!"
+        ],
+        "kwargs": {}
+      },
+      "output_data": null,
+      "metadata": null,
+      "parent_event_id": null,
+      "depth_level": 0,
+      "error_info": null
+    },
+    {
+      "event_id": "method_response_0003_1698",
+      "event_type": "method_response",
+      "timestamp": "2025-09-14T23:16:21.698556",
+      "duration_ms": 105.03911972045898,
+      "agent_id": "chatbot_alice",
+      "agent_type": null,
+      "method_name": "chat",
+      "function_name": null,
+      "input_data": null,
+      "output_data": "Bot Alice: I received 'Hello!'",
+      "metadata": null,
+      "parent_event_id": "method_call_0002_1593",
+      "depth_level": 1,
+      "error_info": null
+    },
+    {
+      "event_id": "method_call_0004_1698",
+      "event_type": "method_call",
+      "timestamp": "2025-09-14T23:16:21.698583",
+      "duration_ms": null,
+      "agent_id": "chatbot_alice",
+      "agent_type": null,
+      "method_name": "chat",
+      "function_name": null,
+      "input_data": {
+        "args": [
+          "How are you?"
+        ],
+        "kwargs": {}
+      },
+      "output_data": null,
+      "metadata": null,
+      "parent_event_id": null,
+      "depth_level": 0,
+      "error_info": null
+    },
+    {
+      "event_id": "method_response_0005_1799",
+      "event_type": "method_response",
+      "timestamp": "2025-09-14T23:16:21.799527",
+      "duration_ms": 100.91614723205566,
+      "agent_id": "chatbot_alice",
+      "agent_type": null,
+      "method_name": "chat",
+      "function_name": null,
+      "input_data": null,
+      "output_data": "Bot Alice: I received 'How are you?'",
+      "metadata": null,
+      "parent_event_id": "method_call_0004_1698",
+      "depth_level": 1,
+      "error_info": null
+    },
+    {
+      "event_id": "method_call_0006_1799",
+      "event_type": "method_call",
+      "timestamp": "2025-09-14T23:16:21.799553",
+      "duration_ms": null,
+      "agent_id": "chatbot_alice",
+      "agent_type": null,
+      "method_name": "get_history",
+      "function_name": null,
+      "input_data": {
+        "args": [],
+        "kwargs": {}
+      },
+      "output_data": null,
+      "metadata": null,
+      "parent_event_id": null,
+      "depth_level": 0,
+      "error_info": null
+    },
+    {
+      "event_id": "method_response_0007_1799",
+      "event_type": "method_response",
+      "timestamp": "2025-09-14T23:16:21.799559",
+      "duration_ms": 0.0021457672119140625,
+      "agent_id": "chatbot_alice",
+      "agent_type": null,
+      "method_name": "get_history",
+      "function_name": null,
+      "input_data": null,
+      "output_data": [
+        "User: Hello!",
+        "Bot Alice: I received 'Hello!'",
+        "User: How are you?",
+        "Bot Alice: I received 'How are you?'"
+      ],
+      "metadata": null,
+      "parent_event_id": "method_call_0006_1799",
+      "depth_level": 1,
+      "error_info": null
+    },
+    {
+      "event_id": "function_call_0008_1799",
+      "event_type": "function_call",
+      "timestamp": "2025-09-14T23:16:21.799752",
+      "duration_ms": null,
+      "agent_id": null,
+      "agent_type": null,
+      "method_name": null,
+      "function_name": "weather_func",
+      "input_data": {
+        "args": [
+          "Tokyo"
+        ],
+        "kwargs": {}
+      },
+      "output_data": null,
+      "metadata": {
+        "signature": "(location: str) -> Dict[str, Any]"
+      },
+      "parent_event_id": null,
+      "depth_level": 0,
+      "error_info": null
+    },
+    {
+      "event_id": "function_response_0009_2002",
+      "event_type": "function_response",
+      "timestamp": "2025-09-14T23:16:22.002136",
+      "duration_ms": 202.3458480834961,
+      "agent_id": null,
+      "agent_type": null,
+      "method_name": null,
+      "function_name": "weather_func",
+      "input_data": null,
+      "output_data": {
+        "location": "Tokyo",
+        "temperature": "22\u00b0C",
+        "condition": "Sunny",
+        "timestamp": 1757906182.0020921
+      },
+      "metadata": null,
+      "parent_event_id": "function_call_0008_1799",
+      "depth_level": 1,
+      "error_info": null
+    },
+    {
+      "event_id": "agent_init_0010_2002",
+      "event_type": "agent_init",
+      "timestamp": "2025-09-14T23:16:22.002239",
+      "duration_ms": null,
+      "agent_id": "data_analyzer",
+      "agent_type": "DataAnalysisAgent",
+      "method_name": null,
+      "function_name": null,
+      "input_data": null,
+      "output_data": null,
+      "metadata": {
+        "agent_class": "<class '__main__.DataAnalysisAgent'>",
+        "agent_module": "__main__",
+        "agent_attributes": {
+          "data_cache": "{}"
+        }
+      },
+      "parent_event_id": null,
+      "depth_level": 0,
+      "error_info": null
+    },
+    {
+      "event_id": "method_call_0011_2002",
+      "event_type": "method_call",
+      "timestamp": "2025-09-14T23:16:22.002290",
+      "duration_ms": null,
+      "agent_id": "data_analyzer",
+      "agent_type": null,
+      "method_name": "load_data",
+      "function_name": null,
+      "input_data": {
+        "args": [
+          "sales_db"
+        ],
+        "kwargs": {}
+      },
+      "output_data": null,
+      "metadata": null,
+      "parent_event_id": null,
+      "depth_level": 0,
+      "error_info": null
+    },
+    {
+      "event_id": "method_response_0012_2303",
+      "event_type": "method_response",
+      "timestamp": "2025-09-14T23:16:22.303669",
+      "duration_ms": 301.2862205505371,
+      "agent_id": "data_analyzer",
+      "agent_type": null,
+      "method_name": "load_data",
+      "function_name": null,
+      "input_data": null,
+      "output_data": true,
+      "metadata": null,
+      "parent_event_id": "method_call_0011_2002",
+      "depth_level": 1,
+      "error_info": null
+    },
+    {
+      "event_id": "method_call_0013_2303",
+      "event_type": "method_call",
+      "timestamp": "2025-09-14T23:16:22.303717",
+      "duration_ms": null,
+      "agent_id": "data_analyzer",
+      "agent_type": null,
+      "method_name": "analyze",
+      "function_name": null,
+      "input_data": {
+        "args": [
+          "sales_db"
+        ],
+        "kwargs": {}
+      },
+      "output_data": null,
+      "metadata": null,
+      "parent_event_id": null,
+      "depth_level": 0,
+      "error_info": null
+    },
+    {
+      "event_id": "method_response_0014_2808",
+      "event_type": "method_response",
+      "timestamp": "2025-09-14T23:16:22.808800",
+      "duration_ms": 505.0499439239502,
+      "agent_id": "data_analyzer",
+      "agent_type": null,
+      "method_name": "analyze",
+      "function_name": null,
+      "input_data": null,
+      "output_data": {
+        "analysis": "Analysis of sales_db",
+        "insights": [
+          "insight1",
+          "insight2"
+        ],
+        "confidence": 0.85
+      },
+      "metadata": null,
+      "parent_event_id": "method_call_0013_2303",
+      "depth_level": 1,
+      "error_info": null
+    },
+    {
+      "event_id": "method_call_0015_2808",
+      "event_type": "method_call",
+      "timestamp": "2025-09-14T23:16:22.808832",
+      "duration_ms": null,
+      "agent_id": "data_analyzer",
+      "agent_type": null,
+      "method_name": "generate_report",
+      "function_name": null,
+      "input_data": {
+        "args": [
+          {
+            "analysis": "Analysis of sales_db",
+            "insights": [
+              "insight1",
+              "insight2"
+            ],
+            "confidence": 0.85
+          }
+        ],
+        "kwargs": {}
+      },
+      "output_data": null,
+      "metadata": null,
+      "parent_event_id": null,
+      "depth_level": 0,
+      "error_info": null
+    },
+    {
+      "event_id": "method_response_0016_3012",
+      "event_type": "method_response",
+      "timestamp": "2025-09-14T23:16:23.012010",
+      "duration_ms": 203.15098762512207,
+      "agent_id": "data_analyzer",
+      "agent_type": null,
+      "method_name": "generate_report",
+      "function_name": null,
+      "input_data": null,
+      "output_data": "Report: Analysis of sales_db",
+      "metadata": null,
+      "parent_event_id": "method_call_0015_2808",
+      "depth_level": 1,
+      "error_info": null
+    },
+    {
+      "event_id": "function_call_0017_3012",
+      "event_type": "function_call",
+      "timestamp": "2025-09-14T23:16:23.012376",
+      "duration_ms": null,
+      "agent_id": null,
+      "agent_type": null,
+      "method_name": null,
+      "function_name": "auto_bot_chat",
+      "input_data": {
+        "args": [
+          "Auto-wrapped message!"
+        ],
+        "kwargs": {}
+      },
+      "output_data": null,
+      "metadata": {
+        "signature": "(message: str) -> str"
+      },
+      "parent_event_id": null,
+      "depth_level": 0,
+      "error_info": null
+    },
+    {
+      "event_id": "function_response_0018_3117",
+      "event_type": "function_response",
+      "timestamp": "2025-09-14T23:16:23.117398",
+      "duration_ms": 104.98690605163574,
+      "agent_id": null,
+      "agent_type": null,
+      "method_name": null,
+      "function_name": "auto_bot_chat",
+      "input_data": null,
+      "output_data": "Bot Bob: I received 'Auto-wrapped message!'",
+      "metadata": null,
+      "parent_event_id": "function_call_0017_3012",
+      "depth_level": 1,
+      "error_info": null
+    },
+    {
+      "event_id": "custom_0019_3117",
+      "event_type": "custom",
+      "timestamp": "2025-09-14T23:16:23.117454",
+      "duration_ms": null,
+      "agent_id": null,
+      "agent_type": null,
+      "method_name": null,
+      "function_name": null,
+      "input_data": {
+        "user_id": 123,
+        "timestamp": 1757906183.11745
+      },
+      "output_data": null,
+      "metadata": {
+        "custom_event_name": "user_login"
+      },
+      "parent_event_id": null,
+      "depth_level": 0,
+      "error_info": null
+    },
+    {
+      "event_id": "llm_request_0020_3117",
+      "event_type": "llm_request",
+      "timestamp": "2025-09-14T23:16:23.117466",
+      "duration_ms": null,
+      "agent_id": null,
+      "agent_type": null,
+      "method_name": null,
+      "function_name": null,
+      "input_data": {
+        "model": "gpt-3.5-turbo",
+        "messages": [
+          {
+            "role": "user",
+            "content": "test"
+          }
+        ],
+        "message_count": 1
+      },
+      "output_data": null,
+      "metadata": {},
+      "parent_event_id": null,
+      "depth_level": 0,
+      "error_info": null
+    },
+    {
+      "event_id": "llm_response_0021_3117",
+      "event_type": "llm_response",
+      "timestamp": "2025-09-14T23:16:23.117470",
+      "duration_ms": 150.5,
+      "agent_id": null,
+      "agent_type": null,
+      "method_name": null,
+      "function_name": null,
+      "input_data": null,
+      "output_data": {
+        "response": "response",
+        "response_length": 8
+      },
+      "metadata": {
+        "model": "gpt-3.5-turbo"
+      },
+      "parent_event_id": null,
+      "depth_level": 0,
+      "error_info": null
+    }
+  ]
+}
